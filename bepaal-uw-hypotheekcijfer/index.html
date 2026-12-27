@@ -256,6 +256,19 @@ main.wiz>.intro-step,main.wiz>section[data-step="10"]{background:transparent;pad
 .fnav{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:26px;padding-top:16px;border-top:1px solid #333}
 .fnav a{color:#fff;font-weight:700;text-decoration:none;font-size:13px}.fnav a:hover{color:var(--y)}
 @media (max-width:860px){.sitefoot .cols3{grid-template-columns:1fr}}
+
+[data-voorbeeld]{margin-left:8px}
+@media (max-width:560px){[data-voorbeeld]{margin:8px 0 0}.navinfo{white-space:nowrap;font-size:12px}.nav .btn{padding-left:12px;padding-right:12px}}
+.sitefoot{text-align:left}
+/* mobiel-fixes */
+.person a,.sec p a:not(.b):not(.btn){color:inherit}
+.flowlist{display:none;list-style:none;margin:10px 0 0;padding:0;counter-reset:f}
+.flowlist li{position:relative;padding:12px 12px 12px 52px;border:1px solid #d5dce6;background:#fff;margin-bottom:8px;counter-increment:f;font-size:14px;line-height:1.45}
+.flowlist li:before{content:counter(f);position:absolute;left:12px;top:11px;width:28px;height:30px;display:grid;place-items:center;font-weight:900;background:var(--y);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.flowlist li b{display:block}.flowlist li.alt{border-style:dashed;margin-left:20px}.flowlist li.alt:before{background:#e6ecf3}
+.flowloop{font-weight:700;color:#8a6200;font-size:13.5px;margin:4px 0 0}.flowlist li.alt{counter-increment:none}.flowlist li.alt:before{content:"of"}
+@media (max-width:700px){.flowsvg{display:none}.flowlist{display:block}
+.person{gap:12px;padding:16px}.person .av{width:60px;height:68px}.person .pi{font-size:13.5px;line-height:1.55}.person b{font-size:16px}}
 </style>
 <script>
 /* gemarkeerd cijfer in het logo: volgt het cijfer in de zeshoek van deze pagina */
@@ -456,7 +469,7 @@ function zetLogoCijfer(c){document.querySelectorAll('.hclogo').forEach(function(
       <h1>Hypotheekcheck<br><span>Bepaal je hypotheekcijfer</span></h1>
       <p class="lead">Weet waar je aan toe bent. Nu en later. Met de hypotheekcheck zie je eenvoudig en snel of je je hypotheek kunt blijven betalen, nu en op belangrijke momenten in de toekomst. In het rapport lees je ook wat je kunt doen om op tijd af te lossen: sparen, extra aflossen of een andere hypotheekvorm.</p>
       <button class="btn btn-k" type="button" data-next>Start de hypotheekcheck →</button>
-      <button class="btn btn-l" type="button" data-voorbeeld style="margin-left:8px">Bekijk met voorbeeldgegevens</button>
+      <button class="btn btn-l" type="button" data-voorbeeld>Bekijk met voorbeeldgegevens</button>
       <div class="hint" style="color:#010101;margin-top:8px">Duurt ongeveer 15 minuten. Je bestaande hypotheekcontract verandert niet. <button type="button" class="lnk" data-voorbeeldrapport>Bekijk een voorbeeldrapport</button></div>
     </div>
   </div>

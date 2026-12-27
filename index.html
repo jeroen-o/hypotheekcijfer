@@ -152,6 +152,16 @@ h2.h{overflow-wrap:break-word;hyphens:auto}@media (max-width:520px){h2.h{font-si
 .strip img{min-width:0;width:100%;height:96px;padding:16px 22px!important;border:1px solid #d5dce6!important;object-fit:contain;background:#fff;border:2px solid var(--k);padding:10px}
 @media (max-width:980px){.strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media (max-width:520px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* mobiel-fixes */
+.person a,.sec p a:not(.b):not(.btn){color:inherit}
+.flowlist{display:none;list-style:none;margin:10px 0 0;padding:0;counter-reset:f}
+.flowlist li{position:relative;padding:12px 12px 12px 52px;border:1px solid #d5dce6;background:#fff;margin-bottom:8px;counter-increment:f;font-size:14px;line-height:1.45}
+.flowlist li:before{content:counter(f);position:absolute;left:12px;top:11px;width:28px;height:30px;display:grid;place-items:center;font-weight:900;background:var(--y);clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.flowlist li b{display:block}.flowlist li.alt{border-style:dashed;margin-left:20px}.flowlist li.alt:before{background:#e6ecf3}
+.flowloop{font-weight:700;color:#8a6200;font-size:13.5px;margin:4px 0 0}.flowlist li.alt{counter-increment:none}.flowlist li.alt:before{content:"of"}
+@media (max-width:700px){.flowsvg{display:none}.flowlist{display:block}
+.person{gap:12px;padding:16px}.person .av{width:60px;height:68px}.person .pi{font-size:13.5px;line-height:1.55}.person b{font-size:16px}}
 </style></head>
 <body class="site-body"><div class="sitehead"><div class="in"><a href="" aria-label="Home"><svg class="hclogo" role="img" aria-label="Hypotheekcijfer.nl" version="1.1" id="Layer_d" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
 	 viewBox="0 0 190.2 43.9" style="enable-background:new 0 0 190.2 43.9;" xml:space="preserve">
